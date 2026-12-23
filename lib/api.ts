@@ -1,4 +1,4 @@
-const API_URL = "https://script.google.com/macros/s/AKfycbyZEvaP9ugDhxOsXd1Sj7L3ouZiB4h5LD_zO9X1ZTZpuCgtosgN3_CWlZncm6tHBC6Q/exec";
+const API_URL = "https://script.google.com/macros/s/AKfycby1db-A26uCqphP29nw7t6fOnUm-Pnt03nnM8FgZG3DZrfxIRPApGyUdcYfmBD4O7l9dw/exec";
 
 export interface BeritaItem {
   id: number | string;
