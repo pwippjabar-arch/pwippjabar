@@ -135,14 +135,25 @@ export default function AboutPage() {
             <div className="space-y-3">
               <div className="relative w-full rounded-2xl overflow-hidden shadow-md bg-black aspect-video">
                 <iframe
-                  className="absolute top-0 left-0 w-full h-full"
-                  src="https://www.youtube.com/embed/Jhpgej9IIjw"
+                  className="absolute top-0 left-0 w-full h-full border-0"
+                  src="https://www.youtube.com/embed/Jhpgej9IIjw?rel=0"
                   title="Mars Ikatan Pelajar Persis"
                   allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                  referrerPolicy="strict-origin-when-cross-origin"
                   allowFullScreen
                 ></iframe>
               </div>
-              <p className="text-xs text-gray-400 text-center">Video resmi Mars Ikatan Pelajar Persis dari YouTube</p>
+              <p className="text-xs text-gray-400 text-center">
+                Video resmi Mars Ikatan Pelajar Persis dari YouTube ·{' '}
+                <a
+                  href="https://youtu.be/Jhpgej9IIjw"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="text-brand-red font-semibold hover:underline"
+                >
+                  Tonton langsung di YouTube &rarr;
+                </a>
+              </p>
             </div>
 
             <div className="bg-gray-50 p-6 sm:p-8 rounded-2xl border border-gray-100">
